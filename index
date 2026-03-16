@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WankaWarm | Chocolate de Taza & Delivery Huancayo</title>
+    <style>
+        :root {
+            /* Paleta de colores ajustada para combinar con las imágenes */
+            --chocolate-oscuro: #3E2723;
+            --crema-suave: #FFFDE7;
+            --rojo-wanka: #E53935; /* Rojo vibrante */
+            --fucsia-wanka: #D81B60; /* Fucsia andino */
+            --turquesa-wanka: #00ACC1; /* Turquesa andino */
+            --naranja-wanka: #FB8C00;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif; /* Fuente moderna y aesthetic */
+            margin: 0;
+            background-color: var(--crema-suave);
+            color: var(--chocolate-oscuro);
+        }
+
+        header {
+            background-color: var(--chocolate-oscuro);
+            color: white;
+            padding: 1.5rem;
+            text-align: center;
+            /* Detalle de borde degradado con los colores de los telares */
+            border-bottom: 8px solid;
+            border-image: linear-gradient(to right, var(--rojo-wanka), var(--fucsia-wanka), var(--turquesa-wanka)) 1;
+        }
+
+        header h1 { margin: 0; font-size: 2.2rem; }
+        header p { margin: 5px 0 0; font-weight: 300; opacity: 0.9; }
+
+        .hero {
+            padding: 4rem 2rem;
+            text-align: center;
+            /* IMAGEN GENERADA POR IA 1: BANNER PRINCIPAL (Corregida) */
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.6)), url('https://i.imgur.com/8N4U5C7.png');
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+
+        .hero h2 { font-size: 2.5rem; margin-bottom: 0.5rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+        .hero p { font-size: 1.2rem; margin-bottom: 2rem; text-shadow: 1px 1px 3px rgba(0,0,0,0.5); }
+
+        .cta-button {
+            background-color: var(--fucsia-wanka);
+            color: white;
+            padding: 18px 35px;
+            border: none;
+            border-radius: 50px; /* Súper redondeado (Gen Z style) */
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: transform 0.2s, background-color 0.2s;
+            box-shadow: 0 4px 15px rgba(216, 27, 96, 0.4);
+        }
+
+        .cta-button:hover {
+            transform: scale(1.05);
+            background-color: #C2185B;
+        }
+
+        main {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 2rem 1rem;
+        }
+
+        .product-card {
+            background: white;
+            margin: 15px;
+            width: 300px;
+            border-radius: 20px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            overflow: hidden; /* Bordes redondeados respetados */
+            transition: box-shadow 0.3s;
+        }
+
+        .product-card:hover {
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .product-info {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .product-card h3 { margin-top: 0; color: var(--chocolate-oscuro); }
+        .product-card p { font-size: 0.95rem; color: #5D4037; line-height: 1.4; }
+
+        .price {
+            font-size: 1.8rem;
+            color: var(--rojo-wanka);
+            font-weight: 700;
+            margin: 15px 0;
+        }
+
+        .whatsapp-float {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            background-color: #25d366;
+            color: white;
+            padding: 18px;
+            border-radius: 50px;
+            text-decoration: none;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            z-index: 100;
+        }
+
+        footer {
+            text-align: center;
+            padding: 3rem 1rem;
+            background-color: #EEE;
+            color: #777;
+            font-size: 0.9rem;
+            border-top: 1px solid #DDD;
+        }
+
+        /* Responsive para celulares */
+        @media (max-width: 600px) {
+            .hero h2 { font-size: 2rem; }
+            .product-card { width: 100%; }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1>WankaWarm ☕</h1>
+        <p>Tradición & Calor a tu puerta</p>
+    </header>
+
+    <section class="hero">
+        <h2>¿Frío en Huancayo?</h2>
+        <p>El calor que te abriga llega en 30 min.</p>
+        <a href="#catalogo" class="cta-button">Ver el Menú</a>
+    </section>
+
+    <main id="catalogo">
+        <div class="product-card">
+            <div class="product-image" style="background-image: url('https://i.imgur.com/L4p8Y8e.png');"></div>
+            <div class="product-info">
+                <h3>WankaBox Estudiante</h3>
+                <p>Chocolate Satipo premium + Marshmallows + Alfajor artesanal con toque Wanka.</p>
+                <p class="price">S/ 18.00</p>
+                <button class="cta-button" style="background-color: var(--turquesa-wanka); width: 100%; box-shadow: none;">¡Lo quiero! 😋</button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image" style="background-image: url('https://i.imgur.com/C7V9N2B.png');"></div>
+            <div class="product-info">
+                <h3>WankaBox Dúo (Parejas)</h3>
+                <p>2 Chocolates grandes + Porción de Croissants premium. ¡Para compartir el calor!</p>
+                <p class="price">S/ 32.00</p>
+                <button class="cta-button" style="background-color: var(--turquesa-wanka); width: 100%; box-shadow: none;">¡Pedir Dúo! 💖</button>
+            </div>
+        </div>
+    </main>
+
+    <a href="https://wa.me/51999999999?text=Hola%20WankaWarm,%20quiero%20pedir%20un%20calorcito..." class="whatsapp-float" target="_blank">
+        <span>💬</span> Pide por WhatsApp
+    </a>
+
+    <footer>
+        <p>© 2026 WankaWarm Huancayo. Hecho con ❤️ para la Incontrastable.</p>
+        <p style="font-size: 0.8rem;">Imágenes generadas con IA para prototipo de negocio.</p>
+    </footer>
+
+</body>
+</html>
